@@ -42,6 +42,7 @@ maps the regular CRS IDs from 900K for each rule to the range 9,900,000 - 9,999,
 | vimbadmin-crs-plugin | 9,529,000 - 9,529,999 | [eilandert/vimbadmin-crs-plugin](https://github.com/eilandert/vimbadmin-crs-plugin) | 3rd-party | &#9989;&nbsp;tested | ![Integration tests](https://github.com/eilandert/vimbadmin-crs-plugin/actions/workflows/integration.yml/badge.svg) | Apache-2.0 |
 | plex-rule-exclusions-plugin | 9,530,000 - 9,530,999 | [davidscarth/plex-rule-exclusions-plugin](https://github.com/davidscarth/plex-rule-exclusions-plugin) | 3rd-party | &#9989;&nbsp;tested | ![Integration tests](https://github.com/davidscarth/plex-rule-exclusions-plugin/actions/workflows/integration.yml/badge.svg) | Apache-2.0 |
 | plex-hardening-plugin | 9,531,000 - 9,531,999 | [davidscarth/plex-hardening-plugin](https://github.com/davidscarth/plex-hardening-plugin) | 3rd-party | &#9989;&nbsp;tested | ![Integration tests](https://github.com/davidscarth/plex-hardening-plugin/actions/workflows/integration.yml/badge.svg) | Apache-2.0 |
+| bunkerweb | 9,800,000 - 9,899,999 | [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb) | 3rd-party | &#9989;&nbsp;tested |  | AGPL-3.0-only |
 | incubator | 9,900,000 - 9,999,999 | [coreruleset/incubator-plugin](https://github.com/coreruleset/incubator-plugin) | official | being tested |  | Apache-2.0 |
 <!-- END GENERATED:REGISTRY_TABLE -->
 
