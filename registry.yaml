@@ -244,6 +244,16 @@ plugins:
     ci: true
     license: Apache-2.0
 
+  # Umbrella entry for the BunkerWeb ecosystem (core, PRO plugins, external
+  # plugins, community templates). Blocks inside the range are allocated in the
+  # ledger: https://docs.bunkerweb.io/latest/advanced/#modsecurity-rule-ids
+  - name: bunkerweb
+    rule_id_range: {start: 9800000, end: 9899999}
+    repository: https://github.com/bunkerity/bunkerweb
+    type: 3rd-party
+    status: tested
+    license: AGPL-3.0-only
+
   - name: incubator
     rule_id_range: {start: 9900000, end: 9999999}
     repository: https://github.com/coreruleset/incubator-plugin

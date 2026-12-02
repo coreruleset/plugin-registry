@@ -358,6 +358,17 @@
       "type": "3rd-party"
     },
     {
+      "license": "AGPL-3.0-only",
+      "name": "bunkerweb",
+      "repository": "https://github.com/bunkerity/bunkerweb",
+      "rule_id_range": {
+        "end": 9899999,
+        "start": 9800000
+      },
+      "status": "tested",
+      "type": "3rd-party"
+    },
+    {
       "license": "Apache-2.0",
       "name": "incubator",
       "repository": "https://github.com/coreruleset/incubator-plugin",
