@@ -48,7 +48,7 @@ Each entry under `plugins` has:
 | `status`        | yes      | `tested`, `being-tested`, `untested`, or `draft` — the same maturity scale as `plugin.yaml`, but attested here through review rather than self-declared. |
 | `ci`            | no       | Whether the repository has a `.github/workflows/integration.yml` workflow. Defaults to `false`; drives whether the generated CI badge is shown. |
 | `private`       | no       | Whether the repository is private. Defaults to `false`; shown as `(Private)` next to the status. |
-| `license`       | yes      | SPDX license identifier (e.g., `Apache-2.0`, `GPL-2.0`). |
+| `license`       | yes      | SPDX license identifier from the list in `registry-schema.json` (e.g., `Apache-2.0`, `GPL-2.0`). A license not on the list is added with a pull request to the schema, so a typo such as `Apach-2.0` fails validation instead of being accepted. |
 
 Top-level `reserved` documents rule ID ranges that are intentionally not allocated, each with a
 `rule_id_range` and a `note` explaining why (for example, a range vacated by a retired plugin) so
