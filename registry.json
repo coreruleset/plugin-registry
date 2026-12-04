@@ -169,18 +169,6 @@
     {
       "ci": true,
       "license": "Apache-2.0",
-      "name": "machine-learning-integration-plugin",
-      "repository": "https://github.com/coreruleset/machine-learning-integration-plugin",
-      "rule_id_range": {
-        "end": 9516999,
-        "start": 9516000
-      },
-      "status": "draft",
-      "type": "official"
-    },
-    {
-      "ci": true,
-      "license": "Apache-2.0",
       "name": "performance-plugin",
       "private": true,
       "repository": "https://github.com/coreruleset/performance-plugin",
@@ -382,6 +370,13 @@
       "rule_id_range": {
         "end": 9514999,
         "start": 9514000
+      }
+    },
+    {
+      "note": "Vacated by the archived machine-learning-integration plugin; not yet reallocated.",
+      "rule_id_range": {
+        "end": 9516999,
+        "start": 9516000
       }
     }
   ],
