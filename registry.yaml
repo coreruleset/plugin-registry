@@ -117,14 +117,6 @@ plugins:
     ci: true
     license: Apache-2.0
 
-  - name: machine-learning-integration-plugin
-    rule_id_range: {start: 9516000, end: 9516999}
-    repository: https://github.com/coreruleset/machine-learning-integration-plugin
-    type: official
-    status: draft
-    ci: true
-    license: Apache-2.0
-
   - name: performance-plugin
     rule_id_range: {start: 9517000, end: 9517999}
     repository: https://github.com/coreruleset/performance-plugin
@@ -260,3 +252,7 @@ reserved:
     note: >-
       Vacated by the retired ModSecurity v2 dos-protection plugin
       Not yet reallocated.
+  - rule_id_range: {start: 9516000, end: 9516999}
+    note: >-
+      Vacated by the archived machine-learning-integration plugin;
+      not yet reallocated.
